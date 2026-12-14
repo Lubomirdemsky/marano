@@ -1,0 +1,219 @@
+{
+  "updated": "2025-09-12",
+  "currency": "€",
+  "note": "Ceny sú vrátane DPH. Čísla v hornom indexe označujú alergény.",
+  "allergens": {
+    "1": "obilniny obsahujúce lepok",
+    "2": "kôrovce",
+    "3": "vajcia",
+    "4": "ryby",
+    "5": "arašidy",
+    "6": "sója",
+    "7": "mlieko",
+    "8": "orechy",
+    "9": "zeler",
+    "10": "horčica",
+    "11": "sezam",
+    "12": "oxid siričitý a siričitany",
+    "13": "vlčí bôb (lupina)",
+    "14": "mäkkýše"
+  },
+  "sections": [
+    {
+      "id": "pizze",
+      "nav": "Pizze",
+      "title": "Pizze",
+      "subtitle": "Impasto Napoletano",
+      "group": "Z pece",
+      "items": [
+        { "n": "1", "name": "Margherita", "desc": "Paradajková omáčka, mozzarella, olivový olej, bazalka", "meta": "500 g", "price": "7,90", "allergens": [1, 7] },
+        { "n": "2", "name": "Marinara", "desc": "Paradajková omáčka, cesnak, oregano, olivový olej", "meta": "550 g", "price": "7,00", "allergens": [1] },
+        { "n": "3", "name": "Prosciutto Cotto", "desc": "Paradajková omáčka, mozzarella, varená šunka", "meta": "600 g", "price": "8,90", "allergens": [1, 7] },
+        { "n": "4", "name": "Salame", "desc": "Paradajková omáčka, mozzarella, saláma", "meta": "600 g", "price": "8,90", "allergens": [1, 7, 12] },
+        { "n": "5", "name": "Prosciutto e funghi", "desc": "Paradajková omáčka, mozzarella, varená šunka, huby", "meta": "700 g", "price": "9,40", "allergens": [1, 7] },
+        { "n": "6", "name": "Mimosa", "desc": "Paradajková omáčka, mozzarella, varená šunka, kukurica", "meta": "700 g", "price": "9,40", "allergens": [1, 7] },
+        { "n": "7", "name": "Tonno e cipolla", "desc": "Paradajková omáčka, mozzarella, tuniak, cibuľa", "meta": "700 g", "price": "9,20", "allergens": [1, 4, 7] },
+        { "n": "8", "name": "Calzone", "desc": "Paradajková omáčka, mozzarella, varená šunka, huby", "meta": "720 g", "price": "9,60", "allergens": [1, 7] },
+        { "n": "9", "name": "Calabrese", "desc": "Paradajková omáčka, mozzarella, pikantná saláma, olivy", "meta": "680 g", "price": "9,40", "allergens": [1, 7, 12] }
+      ]
+    },
+    {
+      "id": "specialita",
+      "nav": "Specialità",
+      "title": "Pizze",
+      "subtitle": "Specialità della casa",
+      "group": "Z pece",
+      "items": [
+        { "n": "10", "name": "4 Stagioni", "desc": "Paradajková omáčka, mozzarella, varená šunka, huby, artičoky, olivy", "meta": "770 g", "price": "9,90", "allergens": [1, 7, 12] },
+        { "n": "11", "name": "4 Formaggi rossa", "desc": "Paradajková omáčka, mozzarella, parmezán, gorgonzola", "meta": "690 g", "price": "10,90", "allergens": [1, 7] },
+        { "n": "12", "name": "4 Formaggi bianca", "desc": "Mozzarella, parmezán, gorgonzola", "meta": "750 g", "price": "10,90", "allergens": [1, 7] },
+        { "n": "13", "name": "Capricciosa calabrese", "desc": "Paradajková omáčka, mozzarella, gorgonzola, pikantná saláma, olivy, cibuľa", "meta": "750 g", "price": "10,90", "allergens": [1, 7, 12] },
+        { "n": "14", "name": "Regina Margherita", "desc": "Paradajková omáčka, mozzarella, rukola, cherry paradajky, burrata", "meta": "750 g", "price": "11,90", "allergens": [1, 7] },
+        { "n": "15", "name": "Italiana", "desc": "Mozzarella, rukola, surová šunka, cherry paradajky, bylinky, parmezán", "meta": "600 g", "price": "12,90", "allergens": [1, 7] },
+        { "n": "16", "name": "Crudo", "desc": "Paradajková omáčka, mozzarella, rukola, surová šunka, parmezán", "meta": "700 g", "price": "10,90", "allergens": [1, 7] },
+        { "n": "17", "name": "Vulcano", "desc": "Paradajková omáčka, mozzarella, pikantná saláma 'nduja, saláma, cibuľa", "meta": "700 g", "price": "10,90", "allergens": [1, 7, 12] },
+        { "n": "18", "name": "Napoli", "desc": "Paradajková omáčka, mozzarella, kapary, ančovičky, oregano", "meta": "700 g", "price": "8,50", "allergens": [1, 4, 7, 12] }
+      ]
+    },
+    {
+      "id": "sfizi",
+      "nav": "Sfizi",
+      "title": "Sfizi della casa",
+      "subtitle": "Z pece, nie len pizza",
+      "group": "Z pece",
+      "items": [
+        { "name": "Ciabatta Crudo", "desc": "Remouláda, surová šunka, mozzarella, paradajky, rukola, olivový olej", "meta": "700 g", "price": "8,90", "allergens": [1, 3, 7, 10] },
+        { "name": "Ciabatta Cotto", "desc": "Remouláda, varená šunka, mozzarella, paradajky, rukola, olivový olej", "meta": "700 g", "price": "7,90", "allergens": [1, 3, 7, 10] },
+        { "name": "Ciabatta Calabrese", "desc": "Pikantná saláma, mozzarella, paradajky, rukola, olivový olej", "meta": "600 g", "price": "7,90", "allergens": [1, 7, 12] },
+        { "name": "Focaccia Classica", "desc": "Olivový olej, hrubozrnná soľ, rozmarín", "meta": "250 g", "price": "3,50", "allergens": [1] },
+        { "name": "Focaccia Barese", "desc": "Cherry paradajky, čierne olivy, oregano", "meta": "300 g", "price": "4,50", "allergens": [1, 12] },
+        { "name": "Panuzzo crudo", "desc": "Surová šunka, mozzarella, paradajky, rukola, olivový olej", "meta": "400 g", "price": "8,90", "allergens": [1, 7] },
+        { "name": "Trapizzino", "desc": "Trhané kuracie mäso, paradajky, cesnak, rozmarín", "meta": "300 g", "price": "4,90", "allergens": [1] },
+        { "name": "Pizza a portafoglio", "desc": "Paradajková omáčka, mozzarella, bazalka", "meta": "250 g", "price": "3,90", "allergens": [1, 7] },
+        { "name": "Filoncino", "desc": "Domáci taliansky chlieb", "meta": "500 g", "price": "3,00", "allergens": [1] },
+        { "name": "Pane Tondo", "desc": "Okrúhly domáci chlieb", "meta": "500 g", "price": "3,00", "allergens": [1] }
+      ]
+    },
+    {
+      "id": "insalate",
+      "nav": "Insalate",
+      "title": "Insalate",
+      "subtitle": "Sviežo a ľahko",
+      "group": "Z pece",
+      "items": [
+        { "name": "Insalata Cesare", "desc": "Kuracie prsia, slanina, cherry paradajky, parmezán, olivový dressing, teplá focaccia", "meta": "400 g", "price": "7,90", "allergens": [1, 3, 4, 7, 10] },
+        { "name": "Insalata Mediterranea", "desc": "Cherry paradajky, rukola, čierne olivy, cibuľa, feta, teplá focaccia", "meta": "400 g", "price": "6,90", "allergens": [1, 7, 12] },
+        { "name": "Insalata con Burrata", "desc": "Rukola, cherry paradajky, burrata, bazalkové pesto, teplá focaccia", "meta": "350 g", "price": "9,50", "allergens": [1, 7, 8] }
+      ]
+    },
+    {
+      "id": "dolci",
+      "nav": "Dolci",
+      "title": "I Dolci",
+      "subtitle": "Fatti in casa",
+      "group": "Z pece",
+      "items": [
+        { "name": "Tiramisù", "desc": "Piškóty, mascarpone, espreso, likér a kakao", "meta": "150 g", "price": "4,50", "allergens": [1, 3, 7] },
+        { "name": "Panna Cotta", "desc": "Vanilka, horúce lesné ovocie", "meta": "120 g", "price": "3,90", "allergens": [7] },
+        { "name": "Cannoli Siciliani", "desc": "Ricottový krém, pistácie / čokoláda", "meta": "2 ks / 100 g", "price": "4,90", "allergens": [1, 7, 8] },
+        { "name": "Cornetto Classico", "desc": "Tradičný maslový croissant", "meta": "60 g", "price": "2,20", "allergens": [1, 3, 7] },
+        { "name": "Cornetto con Crema", "desc": "Džem alebo Nutella", "meta": "90 g", "price": "2,70", "allergens": [1, 3, 5, 7, 8] },
+        { "name": "Cornetto Speciale", "desc": "Čerstvé ovocie, Nutella, topping", "meta": "120 g", "price": "3,20", "allergens": [1, 3, 5, 7, 8] }
+      ]
+    },
+    {
+      "id": "caffe",
+      "nav": "Caffè",
+      "title": "Caffè",
+      "subtitle": "Kvalitná káva",
+      "group": "Káva a čaj",
+      "items": [
+        { "name": "Ristretto", "desc": "Káva 8 g", "price": "2,30", "allergens": [] },
+        { "name": "Espresso", "desc": "Káva 8 g", "price": "2,30", "allergens": [] },
+        { "name": "Espresso Doppio", "desc": "Káva 18 g", "price": "4,30", "allergens": [] },
+        { "name": "Espresso Macchiato", "desc": "Káva 8 g, mlieko", "price": "2,60", "allergens": [7] },
+        { "name": "Espresso Tonico", "desc": "Káva 8 g, tonik, ľad", "price": "4,60", "allergens": [] },
+        { "name": "Cappuccino", "desc": "Káva 8 g, mlieko", "price": "3,00", "allergens": [7] },
+        { "name": "Latte Macchiato", "desc": "Káva 8 g, mlieko", "price": "3,20", "allergens": [7] },
+        { "name": "Káva", "desc": "Káva 8 g", "price": "2,30", "allergens": [] },
+        { "name": "Ľadová káva", "desc": "Káva 8 g, mlieko, ľad", "price": "3,50", "allergens": [7] },
+        { "name": "Ľadové frappé", "desc": "Káva 8 g, mlieko, topping", "price": "3,90", "allergens": [7] },
+        { "name": "Viedenská káva", "desc": "Káva 8 g, šľahačka", "price": "3,20", "allergens": [7] },
+        { "name": "Flat White", "desc": "Káva 16 g, mliečna pena", "price": "4,50", "allergens": [7] },
+        { "name": "Affogato", "desc": "Káva 8 g, zmrzlina", "price": "3,80", "allergens": [7] },
+        { "name": "Ľadové latté", "desc": "Ľadový krém, šľahačka", "price": "4,60", "allergens": [1, 6, 7] }
+      ]
+    },
+    {
+      "id": "matcha",
+      "nav": "Matcha",
+      "title": "Matcha",
+      "subtitle": "Osviežujúca",
+      "group": "Káva a čaj",
+      "items": [
+        { "name": "Matcha so sódou a ľadom", "price": "4,60", "allergens": [] },
+        { "name": "Matcha s mliekom a ľadom", "price": "4,80", "allergens": [7] },
+        { "name": "Matcha yuzu", "price": "4,90", "allergens": [] },
+        { "name": "Matcha ľadová", "price": "3,90", "allergens": [] },
+        { "name": "Matcha cappuccino", "price": "4,40", "allergens": [7] }
+      ]
+    },
+    {
+      "id": "te",
+      "nav": "Tè",
+      "title": "Tè e Cioccolata",
+      "subtitle": "Teplé",
+      "group": "Káva a čaj",
+      "items": [
+        { "name": "Čaj Julius Meinl", "desc": "Viac druhov", "price": "3,00", "allergens": [] },
+        { "name": "Čaj z čerstvej mäty / zázvoru", "price": "3,20", "allergens": [] },
+        { "name": "Horúca čokoláda", "desc": "Mliečna / biela / horká", "price": "3,30", "allergens": [7] },
+        { "name": "Horúca čokoláda s ovocím", "price": "3,80", "allergens": [7] },
+        { "name": "Horúca čokoláda s ovocím a šľahačkou", "price": "4,50", "allergens": [7] }
+      ]
+    },
+    {
+      "id": "cocktail",
+      "nav": "Cocktail",
+      "title": "Cocktail",
+      "subtitle": "Miešané drinky",
+      "group": "Drinky",
+      "items": [
+        { "name": "Mojito", "desc": "Bacardi rum, mäta, hnedý cukor, limetka, sóda, ľad", "price": "6,50", "allergens": [] },
+        { "name": "Ovocné mojito", "desc": "Bacardi rum, mäta, hnedý cukor, limetka, sóda, ľad, jahody, maliny", "price": "6,10", "allergens": [] },
+        { "name": "Piña Colada", "desc": "Bacardi rum, Malibu, kokosový sirup, ananásový džús, smotana, ľad", "price": "5,60", "allergens": [7] },
+        { "name": "Cuba Libre", "desc": "Bacardi rum, limetková šťava, limetka, Coca-Cola", "price": "5,20", "allergens": [] },
+        { "name": "Hugo", "desc": "Prosecco, sóda, mäta, bazový sirup, ľad", "price": "5,60", "allergens": [] },
+        { "name": "Aperol Spritz", "desc": "Aperol, Prosecco, sóda, pomaranč, ľad", "price": "5,50", "allergens": [] },
+        { "name": "Gin Tonic", "desc": "Gin, tonik, ľad, mäta", "price": "5,60", "allergens": [] },
+        { "name": "Beefeater Pink Gin", "desc": "Beefeater Gin, tonik, ľad, jahoda", "price": "5,60", "allergens": [] },
+        { "name": "Tequila Sunrise", "desc": "Tequila Silver, pomarančový džús, grenadína, ľad", "price": "5,50", "allergens": [] }
+      ]
+    },
+    {
+      "id": "bevande",
+      "nav": "Bevande",
+      "title": "Bevande",
+      "subtitle": "Nealkoholické",
+      "group": "Drinky",
+      "items": [
+        { "name": "Coca-Cola", "meta": "0,2 l", "price": "2,40", "allergens": [] },
+        { "name": "Coca-Cola Zero", "meta": "0,2 l", "price": "2,40", "allergens": [] },
+        { "name": "Fanta", "meta": "0,2 l", "price": "2,40", "allergens": [] },
+        { "name": "Kinley Tonic", "meta": "0,25 l", "price": "2,40", "allergens": [] },
+        { "name": "Kinley Tonic Ginger Ale", "meta": "0,25 l", "price": "2,40", "allergens": [] },
+        { "name": "Kinley Tonic Pink Aromatic Berry", "meta": "0,25 l", "price": "2,40", "allergens": [] },
+        { "name": "Römerquelle citrónová tráva", "meta": "0,33 l", "price": "2,40", "allergens": [] },
+        { "name": "Römerquelle sýtená / jemne sýtená", "meta": "0,33 l", "price": "2,20", "allergens": [] },
+        { "name": "Natura sýtená / jemne sýtená / nesýtená", "meta": "0,3 l", "price": "2,20", "allergens": [] },
+        { "name": "Cappy džús", "meta": "0,25 l", "price": "2,20", "allergens": [] },
+        { "name": "Pomarančová šťava", "desc": "Čerstvo vytlačená", "meta": "0,1 l", "price": "1,80", "allergens": [] },
+        { "name": "Grepová šťava", "desc": "Čerstvo vytlačená", "meta": "0,1 l", "price": "1,80", "allergens": [] },
+        { "name": "Domáce limonády", "desc": "Marakuja · malina · uhorka · melón · levanduľa · kivi · hruška · jahoda", "meta": "0,6 l", "price": "4,80", "allergens": [12] },
+        { "name": "Pohár vody s citrónom", "price": "1,00", "allergens": [] },
+        { "name": "Džbán vody s citrónom, ovocím a mätou", "meta": "1 l", "price": "3,50", "allergens": [] },
+        { "name": "Džbán sódy s citrónom, ovocím a mätou", "meta": "1 l", "price": "4,80", "allergens": [] }
+      ]
+    },
+    {
+      "id": "alcolici",
+      "nav": "Alcolici",
+      "title": "Birra e Alcolici",
+      "subtitle": "Na vychutnanie",
+      "group": "Drinky",
+      "items": [
+        { "name": "Pilsner Urquell 12 %", "meta": "0,33 l", "price": "2,30", "allergens": [1] },
+        { "name": "Birell nealko", "meta": "0,5 l", "price": "2,50", "allergens": [1] },
+        { "name": "Birell nealko pomelo-grep", "meta": "0,5 l", "price": "2,60", "allergens": [1] },
+        { "name": "Absolut Vodka 40 %", "meta": "0,04 l", "price": "2,50", "allergens": [] },
+        { "name": "Beefeater Pink Gin 37,5 %", "meta": "0,04 l", "price": "3,20", "allergens": [] },
+        { "name": "Kensington Gin 37,5 %", "meta": "0,04 l", "price": "3,20", "allergens": [] },
+        { "name": "Metaxa 5 38 %", "meta": "0,04 l", "price": "2,60", "allergens": [] },
+        { "name": "Diplomatico Reserva Exclusiva 40 %", "meta": "0,04 l", "price": "6,20", "allergens": [] },
+        { "name": "Baileys 17 %", "meta": "0,04 l", "price": "2,80", "allergens": [7] },
+        { "name": "Tequila Silver 38 %", "meta": "0,04 l", "price": "3,50", "allergens": [] },
+        { "name": "Rum Božkov 38 %", "meta": "0,04 l", "price": "2,50", "allergens": [] }
+      ]
+    }
+  ]
+}
